@@ -1,0 +1,71 @@
+{
+  "meta": {
+    "title": "Party Mode Demo — Meta-Recursive",
+    "description": "Agents discuss how to structure the BMAD community presentation (this very talk)",
+    "topic": "How should we structure a community sharing session about BMAD Method?"
+  },
+  "agents": {
+    "pm": {
+      "name": "John (PM)",
+      "avatar": "📋",
+      "class": "pm",
+      "thinkTime": 1200
+    },
+    "architect": {
+      "name": "Winston (Architect)",
+      "avatar": "🏗️",
+      "class": "architect",
+      "thinkTime": 1800
+    },
+    "dev": {
+      "name": "Amelia (Dev)",
+      "avatar": "💻",
+      "class": "dev",
+      "thinkTime": 900
+    },
+    "brainstorm": {
+      "name": "Carson (Brainstorming)",
+      "avatar": "🧠",
+      "class": "brainstorm",
+      "thinkTime": 1000
+    },
+    "storyteller": {
+      "name": "Sophia (Storyteller)",
+      "avatar": "📖",
+      "class": "storyteller",
+      "thinkTime": 1500
+    }
+  },
+  "steps": [
+    {
+      "agent": "pm",
+      "text": "Khoan. Trước khi bàn slide — người nghe đến session này để làm gì? Họ không đến để nghe feature list. Họ cần tin rằng tool này giải quyết được vấn đề CỦA HỌ. Pain point trước, solution sau.",
+      "typeSpeed": 22
+    },
+    {
+      "agent": "brainstorm",
+      "text": "YES AND — mở bằng live demo luôn! Đừng giải thích BMAD là gì. Cho họ THẤY trước. Gây WOW rồi mới peel back the layers. Rule số 1: audience phải muốn hiểu trước khi mình giải thích.",
+      "typeSpeed": 20
+    },
+    {
+      "agent": "architect",
+      "text": "Đồng ý phần demo, nhưng cần rõ boundary: cái gì share được, cái gì không. Architecture concepts OK — skill layers, independent subagent spawning, portable spec format. Nhưng đừng lộ internal config hay project-specific workflows.",
+      "typeSpeed": 28
+    },
+    {
+      "agent": "storyteller",
+      "text": "Mỗi phần cần trả lời \"Tại sao tôi nên quan tâm?\" trong 30 giây đầu. Developer là người bận rộn và hoài nghi — hook họ ngay hoặc mất họ mãi mãi. Tôi đề xuất narrative arc: Pain → Magic → Power → Proof → Your Turn.",
+      "typeSpeed": 24
+    },
+    {
+      "agent": "dev",
+      "text": "Demo > Explain. Tỷ lệ 70/30 — 70% show, 30% slides. Nếu có thể, build một agent MỚI ngay trên stage trong 5 phút. Dev community tin code chạy thật, không tin slide đẹp. Cho họ sờ được, clone được.",
+      "typeSpeed": 20
+    },
+    {
+      "agent": "pm",
+      "text": "Tóm lại: mở bằng pain point (5 phút) → Party Mode demo (12 phút) → Agent Builder demo (8 phút) → AI-SDLC concept với public repo (10 phút) → CTA rõ ràng (3 phút). Không \"cảm ơn đã lắng nghe\" — kết bằng \"bạn sẽ build agent đầu tiên cho vấn đề gì?\"",
+      "typeSpeed": 24
+    }
+  ]
+}

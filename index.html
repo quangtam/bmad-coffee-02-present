@@ -1,0 +1,1140 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMAD Method — Community Sharing</title>
+
+  <!-- Reveal.js -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/theme/black.css">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Custom -->
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+<body>
+  <div class="reveal">
+    <div class="slides">
+
+      <!-- ═══════════════════════════════════════════
+           SLIDE 1: TITLE
+           ═══════════════════════════════════════════ -->
+      <section class="slide-hero">
+        <h1 class="gradient-text">BMAD Method</h1>
+        <p class="tagline">Multi-Agent Development cho thế giới thực</p>
+        <div class="stat-grid" style="max-width: 500px; margin: 2em auto 0 auto; grid-template-columns: repeat(3, 1fr);">
+          <div class="stat-item">
+            <div class="stat-number blue">102</div>
+            <div class="stat-label">Skills</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number purple">13</div>
+            <div class="stat-label">Agents</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number green">9+</div>
+            <div class="stat-label">IDEs</div>
+          </div>
+        </div>
+        <div class="speaker-info">
+          <img src="img/speaker.jpg" alt="Vũ Quang Tám" class="speaker-avatar">
+          <p class="speaker-name">Vũ Quang Tám</p>
+          <p class="speaker-role">AI Lead @ Techcom Life</p>
+          <p class="speaker-exp">Ex CIO @ Edufit, NOVAON, Interspace Việt Nam · 17 năm kinh nghiệm Phát triển Phần mềm, Chuyển đổi số & AI</p>
+        </div>
+        <p class="meta">Community Sharing · 2026</p>
+      </section>
+
+      <!-- ═══════════════════════════════════════════
+           SLIDE 2: FULL IMAGE
+           ═══════════════════════════════════════════ -->
+      <section data-background-image="img/hinh-nen-ngua-hoang-da-3.jpg" data-background-size="contain" data-background-position="center" data-background-color="#000000">
+      </section>
+
+      <!-- ═══════════════════════════════════════════
+           SLIDE 3: AGENTIC OS SHOWCASE
+           ═══════════════════════════════════════════ -->
+      <section class="slide-hero">
+        <div class="act-label">CASE STUDY</div>
+        <h2 style="font-size: 1.8em;">Dự Án Thực Tế Với BMAD<br>
+          <span class="gradient-text" style="font-size: 1.3em;">Agentic OS</span>
+        </h2>
+        <p style="font-size: 0.82em; color: var(--text-secondary); margin-top: 0.3em;">
+          Enterprise-grade Agentic Operating System · Banking Security Standards
+        </p>
+
+        <div class="stat-grid" style="max-width: 700px; margin-top: 1.5em;">
+          <div class="stat-item card card-sm">
+            <div class="stat-number blue">~400K</div>
+            <div class="stat-label">Lines of Code</div>
+          </div>
+          <div class="stat-item card card-sm">
+            <div class="stat-number purple">100+</div>
+            <div class="stat-label">Epics</div>
+          </div>
+          <div class="stat-item card card-sm">
+            <div class="stat-number green">~400</div>
+            <div class="stat-label">Stories</div>
+          </div>
+          <div class="stat-item card card-sm">
+            <div class="stat-number orange">80+</div>
+            <div class="stat-label">Features</div>
+          </div>
+        </div>
+
+        <div style="margin-top: 1.5em; display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; max-width: 650px;">
+          <span class="pill pill-red">PII Masking 7 loại</span>
+          <span class="pill pill-blue">ABAC 6 chiều</span>
+          <span class="pill pill-purple">Prompt Guard 3 lớp</span>
+          <span class="pill pill-green">Multi-Tenant</span>
+          <span class="pill pill-orange">FinOps Governance</span>
+          <span class="pill pill-cyan">0 Secrets in Code</span>
+        </div>
+
+        <p style="font-size: 0.7em; color: var(--text-muted); margin-top: 1.2em;">
+          100% AWS Managed-First · LangGraph Orchestration · Hybrid RAG · Banking-grade Security
+        </p>
+      </section>
+
+      <!-- ═══════════════════════════════════════════
+           SLIDE 3: THE PROBLEM
+           ═══════════════════════════════════════════ -->
+      <section>
+        <div class="act-label">ACT 1 — THE PROBLEM</div>
+        <h2>Developer đang thiếu gì?</h2>
+        <div class="grid-3" style="margin-top: 1.2em;">
+          <div class="card">
+            <div style="font-size: 1.8em; margin-bottom: 8px;">🧠</div>
+            <h3 style="font-size: 0.9em; color: var(--accent-red);">Một góc nhìn duy nhất</h3>
+            <p style="font-size: 0.75em;">Prompt AI → nhận 1 câu trả lời generic. Không có ai phản biện, bổ sung, hay challenge.</p>
+          </div>
+          <div class="card">
+            <div style="font-size: 1.8em; margin-bottom: 8px;">💸</div>
+            <h3 style="font-size: 0.9em; color: var(--accent-orange);">Context bị mất</h3>
+            <p style="font-size: 0.75em;">Mỗi lần prompt mới = bắt đầu lại từ đầu. Kiến trúc, quyết định trước đó bay hết.</p>
+          </div>
+          <div class="card">
+            <div style="font-size: 1.8em; margin-bottom: 8px;">⏰</div>
+            <h3 style="font-size: 0.9em; color: var(--accent-purple);">Không có method</h3>
+            <p style="font-size: 0.75em;">AI mạnh nhưng không có quy trình. Output không consistent, không reproducible.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════
+           SLIDE 3: PAIN POINT
+           ═══════════════════════════════════════════ -->
+      <section>
+        <div class="terminal-mock" style="max-width: 750px;">
+          <div class="terminal-titlebar">
+            <div class="terminal-dot red"></div>
+            <div class="terminal-dot yellow"></div>
+            <div class="terminal-dot green"></div>
+            <span class="terminal-title">daily-life.sh</span>
+          </div>
+          <div class="terminal-body" style="min-height: auto; max-height: none; padding: 20px 24px; font-size: 0.95em;">
+            <div class="code-line visible" style="opacity:1;transform:none;color:var(--accent-green);">$ </span>prompt "Design auth system for my app"</div>
+            <div class="code-line visible" style="opacity:1;transform:none;color:var(--text-muted);">→ Generic response. Không xét edge cases.</div>
+            <div class="code-line visible" style="opacity:1;transform:none;color:var(--accent-green);margin-top:8px;">$ </span>prompt "Consider OAuth + session + mobile"</div>
+            <div class="code-line visible" style="opacity:1;transform:none;color:var(--text-muted);">→ Context lost. Quên hết conversation trước.</div>
+            <div class="code-line visible" style="opacity:1;transform:none;color:var(--accent-green);margin-top:8px;">$ </span>prompt "Never mind, I'll figure it out"</div>
+            <div class="code-line visible" style="opacity:1;transform:none;color:var(--accent-red);margin-top:8px;">→ 3 ngày sau: vẫn stuck.</div>
+          </div>
+        </div>
+        <p class="text-center mt-2" style="font-size: 0.85em; color: var(--text-muted);">
+          Sound familiar? 🙋
+        </p>
+      </section>
+
+      <!-- ═══════════════════════════════════════════
+           SLIDE 4: WHAT IF
+           ═══════════════════════════════════════════ -->
+      <section class="slide-hero">
+        <p style="font-size: 1em; color: var(--text-muted); margin-bottom: 0.3em;">Nhưng nếu...</p>
+        <h2 style="font-size: 2.2em;">Bạn có thể triệu hồi một<br>
+          <span class="gradient-text" style="font-size: 1.2em;">bàn tròn chuyên gia</span><br>
+          <span style="color: var(--text-secondary); font-size: 0.7em;">tranh luận về vấn đề của bạn — ngay lập tức?</span>
+        </h2>
+      </section>
+
+      <!-- ═══════════════════════════════════════════
+           SLIDE 5: PARTY MODE INTRO
+           ═══════════════════════════════════════════ -->
+      <section>
+        <div class="act-label">ACT 2 — PARTY MODE</div>
+        <h2>🎭 Multi-Agent Discussion</h2>
+        <p class="slide-subtitle">Mỗi agent suy nghĩ độc lập · Không phải GPT đóng vai</p>
+
+        <div class="card card-highlight" style="max-width: 700px; margin: 1em auto;">
+          <p style="color: var(--text-primary); font-size: 0.85em; margin: 0;">
+            <strong>Demo scenario:</strong> Các agents thảo luận<br>
+            <em style="color: var(--accent-blue);">"Làm sao structure bài sharing về BMAD cho cộng đồng dev?"</em>
+          </p>
+          <p style="font-size: 0.72em; color: var(--text-muted); margin-top: 8px; margin-bottom: 0;">
+            ⚡ Output thực từ một Party Mode session
+          </p>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════
+           SLIDE 6: PARTY MODE USE CASES
+           ═══════════════════════════════════════════ -->
+      <section>
+        <h2>Khi LLM Thường Bó Tay</h2>
+        <div class="grid-2" style="margin-top: 1.2em; max-width: 800px; align-items: stretch;">
+          <div class="card" style="border-left: 3px solid var(--accent-blue);">
+            <span class="pill pill-cyan" style="margin-bottom: 10px;">Use Case 1</span>
+            <h3 style="font-size: 0.9em; color: var(--accent-blue); margin-bottom: 8px;">🧭 Chọn Giải Pháp Đúng</h3>
+            <p style="font-size: 0.75em; color: var(--text-secondary); margin-bottom: 10px;">
+              LLM thường: đưa 1 giải pháp, bạn chưa kịp hiểu trade-off đã implement rồi.
+            </p>
+            <p style="font-size: 0.75em; color: var(--text-primary); margin: 0;">
+              <strong>Party Mode:</strong> Agents <em>hỏi ngược lại</em> — buộc bạn trả lời, mở ra nhiều chiều suy nghĩ trước khi quyết định. <em style="color: var(--accent-green);">Con người ra quyết định, AI mở rộng góc nhìn</em>.
+            </p>
+          </div>
+          <div class="card" style="border-left: 3px solid var(--accent-red);">
+            <span class="pill pill-orange" style="margin-bottom: 10px;">Use Case 2</span>
+            <h3 style="font-size: 0.9em; color: var(--accent-red); margin-bottom: 8px;">🐛 Bug Không Ai Fix Được</h3>
+            <p style="font-size: 0.75em; color: var(--text-secondary); margin-bottom: 10px;">
+              LLM thường: lặp đi lặp lại cùng approach, patch rồi lại patch, không thoát khỏi vòng xoáy.
+            </p>
+            <p style="font-size: 0.75em; color: var(--text-primary); margin: 0;">
+              <strong>Party Mode:</strong> Architect xem system design, Dev xem code path, QA xem edge cases, DevOps xem runtime — <em style="color: var(--accent-green);">tìm root cause từ mọi góc độ</em>.
+            </p>
+          </div>
+        </div>
+        <p class="text-center mt-2" style="font-size: 0.78em; color: var(--text-muted);">
+          Không phải AI thay bạn — mà AI challenge bạn để bạn quyết tốt hơn.
+        </p>
+      </section>
+
+      <!-- ═══════════════════════════════════════════
+           SLIDE 7: PARTY MODE DEMO ← Interactive
+           ═══════════════════════════════════════════ -->
+      <section data-demo="partyMode">
+        <div class="terminal-mock">
+          <div class="terminal-titlebar">
+            <div class="terminal-dot red"></div>
+            <div class="terminal-dot yellow"></div>
+            <div class="terminal-dot green"></div>
+            <span class="terminal-title">Kiro — Party Mode</span>
+            <span class="status-badge running" style="margin-left: auto;">● Running</span>
+          </div>
+          <div class="terminal-body" id="chat-scroll-container">
+            <div class="chat-container" id="chat-container">
+              <!-- Injected by demo engine -->
+            </div>
+          </div>
+        </div>
+        <div class="key-hint">
+          Nhấn <kbd>Enter</kbd> để xem agent tiếp theo respond
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════
+           SLIDE 7: PARTY MODE RECAP
+           ═══════════════════════════════════════════ -->
+      <section>
+        <h2>Điều vừa xảy ra</h2>
+        <div class="grid-2" style="margin-top: 1em; max-width: 750px;">
+          <div class="card card-sm">
+            <span class="pill pill-blue">5 agents</span>
+            <p style="font-size: 0.78em; margin-top: 8px; color: var(--text-secondary);">Mỗi agent có góc nhìn, style, expertise riêng</p>
+          </div>
+          <div class="card card-sm">
+            <span class="pill pill-purple">Phản biện thực</span>
+            <p style="font-size: 0.78em; margin-top: 8px; color: var(--text-secondary);">Không agree hết — có tranh luận, bổ sung, challenge</p>
+          </div>
+          <div class="card card-sm">
+            <span class="pill pill-green">Actionable output</span>
+            <p style="font-size: 0.78em; margin-top: 8px; color: var(--text-secondary);">Kết quả dùng được ngay, không cần clean up</p>
+          </div>
+          <div class="card card-sm">
+            <span class="pill pill-orange">30 giây</span>
+            <p style="font-size: 0.78em; margin-top: 8px; color: var(--text-secondary);">Thay vì 2 giờ họp với 5 người thật</p>
+          </div>
+        </div>
+        <div style="margin-top: 1.2em; text-align: center;">
+          <span class="pill pill-cyan" style="font-size: 0.7em;">Use cases: Brainstorming · Architecture · Market Research · Bug Triage · Solution Design</span>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════
+           SLIDE 8: BUG FIX DEMO INTRO
+           ═══════════════════════════════════════════ -->
+      <section>
+        <h2>Không chỉ Brainstorm...</h2>
+        <p class="slide-subtitle">Party Mode còn giúp debug & fix bug phức tạp</p>
+
+        <div class="card card-highlight" style="max-width: 700px; margin: 1.5em auto;">
+          <p style="color: var(--text-primary); font-size: 0.85em; margin: 0;">
+            <strong>Scenario:</strong> Production bug — 
+            <span style="color: var(--accent-red);">Payment webhook timeout ngẫu nhiên</span>
+          </p>
+          <p style="font-size: 0.72em; color: var(--text-muted); margin-top: 8px; margin-bottom: 0;">
+            🐛 Lỗi chỉ xảy ra ~5% requests, không reproduce được trên local
+          </p>
+        </div>
+
+        <div class="grid-3" style="margin-top: 1.2em; font-size: 0.75em;">
+          <div class="card card-sm" style="text-align: center;">
+            <span class="pill pill-red">P1 Bug</span>
+            <p style="margin-top: 6px; color: var(--text-secondary);">3 ngày chưa fix</p>
+          </div>
+          <div class="card card-sm" style="text-align: center;">
+            <span class="pill pill-orange">Intermittent</span>
+            <p style="margin-top: 6px; color: var(--text-secondary);">Chỉ 5% requests fail</p>
+          </div>
+          <div class="card card-sm" style="text-align: center;">
+            <span class="pill pill-purple">Multi-layer</span>
+            <p style="margin-top: 6px; color: var(--text-secondary);">Network + DB + Code</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════
+           SLIDE 9: BUG FIX DEMO ← Interactive
+           ═══════════════════════════════════════════ -->
+      <section data-demo="bugFix">
+        <div class="terminal-mock">
+          <div class="terminal-titlebar">
+            <div class="terminal-dot red"></div>
+            <div class="terminal-dot yellow"></div>
+            <div class="terminal-dot green"></div>
+            <span class="terminal-title">Kiro — Party Mode (Bug Triage)</span>
+            <span class="status-badge running" style="margin-left: auto;">● Running</span>
+          </div>
+          <div class="terminal-body" id="bugfix-scroll-container">
+            <div class="chat-container" id="bugfix-chat-container">
+              <!-- Injected by demo engine -->
+            </div>
+          </div>
+        </div>
+        <div class="key-hint">
+          Nhấn <kbd>Enter</kbd> để xem agent tiếp theo phân tích
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════
+           SLIDE 10: HOW IT WORKS
+           ═══════════════════════════════════════════ -->
+      <section>
+        <h2>Cách Party Mode hoạt động</h2>
+        <div class="grid-3" style="margin-top: 1em;">
+          <div class="card">
+            <div style="font-size: 1.5em; margin-bottom: 8px;">🧬</div>
+            <h3 style="font-size: 0.85em; color: var(--accent-purple);">Independent Subagents</h3>
+            <p style="font-size: 0.72em;">Mỗi agent = fresh execution context. Không phải prompt chaining — nhiều LLM calls độc lập.</p>
+          </div>
+          <div class="card">
+            <div style="font-size: 1.5em; margin-bottom: 8px;">🎭</div>
+            <h3 style="font-size: 0.85em; color: var(--accent-blue);">Persona-Driven</h3>
+            <p style="font-size: 0.72em;">Personality + expertise + communication style riêng → output đa dạng, không lặp lại.</p>
+          </div>
+          <div class="card">
+            <div style="font-size: 1.5em; margin-bottom: 8px;">🎯</div>
+            <h3 style="font-size: 0.85em; color: var(--accent-green);">Orchestrator</h3>
+            <p style="font-size: 0.72em;">Tổng hợp → tìm đồng thuận → highlight khác biệt → actionable insight.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════
+           SLIDE 9: AGENT BUILDER INTRO
+           ═══════════════════════════════════════════ -->
+      <section>
+        <div class="act-label">ACT 3 — AGENT BUILDER</div>
+        <h2>Tạo Agent Riêng Cho Domain Của Bạn</h2>
+        <p class="slide-subtitle">Không cần code. Chỉ cần hiểu domain.</p>
+
+        <div class="card card-highlight" style="max-width: 600px; margin: 1.5em auto;">
+          <p style="color: var(--text-primary); font-size: 0.85em; margin: 0;">
+            <strong>Demo:</strong> Tạo <span style="color: var(--accent-green);">Mr. Secu</span> — agent review bảo mật từ zero
+          </p>
+          <p style="font-size: 0.72em; color: var(--text-muted); margin-top: 6px; margin-bottom: 0;">
+            Memory Agent với First Breath — agent có bộ nhớ dài hạn
+          </p>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════
+           SLIDE 10: AGENT BUILDER DEMO ← Interactive
+           ═══════════════════════════════════════════ -->
+      <section data-demo="agentBuilder">
+        <div class="ide-mock">
+          <div class="ide-titlebar">
+            <div class="terminal-dot red"></div>
+            <div class="terminal-dot yellow"></div>
+            <div class="terminal-dot green"></div>
+            <span class="terminal-title">Kiro — Agent Builder</span>
+            <span class="status-badge running" style="margin-left: auto;">● Building</span>
+          </div>
+          <div class="ide-sidebar">
+            <div class="ide-sidebar-item" style="color: var(--text-secondary); font-weight: 600; font-size: 0.8em; padding: 10px 16px;">
+              <span>📁 .kiro/skills/</span>
+            </div>
+            <div class="ide-sidebar-item">
+              <span>📄 bmad-agent-dev/</span>
+            </div>
+            <div class="ide-sidebar-item">
+              <span>📄 bmad-agent-pm/</span>
+            </div>
+            <div class="ide-sidebar-item">
+              <span>📄 bmad-agent-architect/</span>
+            </div>
+            <div class="ide-sidebar-item" id="new-agent-file" style="opacity: 0; transition: all 0.5s ease;">
+              <span>✨ mr-secu/</span>
+            </div>
+          </div>
+          <div class="ide-main" id="ide-scroll-container">
+            <div class="ide-tab-bar">
+              <div class="ide-tab active">SKILL.md</div>
+            </div>
+            <div id="agent-builder-container">
+              <!-- Injected by demo engine -->
+            </div>
+            <div class="progress-bar-mock" id="agent-progress">
+              <div class="progress-bar-fill"></div>
+            </div>
+            <div id="agent-status" style="opacity: 0; transition: opacity 0.4s; margin-top: 12px; font-size: 0.92em;"></div>
+          </div>
+        </div>
+        <div class="key-hint">
+          Nhấn <kbd>Enter</kbd> để xem bước tiếp theo
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════
+           SLIDE 11: AGENT = MARKDOWN
+           ═══════════════════════════════════════════ -->
+      <section>
+        <h2>Agent = Markdown File</h2>
+        <p class="slide-subtitle">Plain text, version control, shareable</p>
+        <div class="grid-2" style="max-width: 700px; margin-top: 1em;">
+          <div class="card card-sm">
+            <p style="font-size: 0.8em; margin: 0;"><strong style="color: var(--accent-blue);">📄 Portable</strong><br>
+            <span style="color: var(--text-secondary); font-size: 0.9em;">Chạy trên 9+ IDEs — Kiro, Cursor, Claude Code, Copilot, Windsurf...</span></p>
+          </div>
+          <div class="card card-sm">
+            <p style="font-size: 0.8em; margin: 0;"><strong style="color: var(--accent-green);">🎭 Persona + Skills</strong><br>
+            <span style="color: var(--text-secondary); font-size: 0.9em;">Personality, expertise, checklist → hành xử nhất quán</span></p>
+          </div>
+          <div class="card card-sm">
+            <p style="font-size: 0.8em; margin: 0;"><strong style="color: var(--accent-purple);">🏗️ Composable</strong><br>
+            <span style="color: var(--text-secondary); font-size: 0.9em;">Mix vào Party Mode, chain trong workflows, stack layers</span></p>
+          </div>
+          <div class="card card-sm">
+            <p style="font-size: 0.8em; margin: 0;"><strong style="color: var(--accent-orange);">🔓 Open Format</strong><br>
+            <span style="color: var(--text-secondary); font-size: 0.9em;">Agent Skills Specification — agentskills.io</span></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════
+           SLIDE 12: 102 SKILLS
+           ═══════════════════════════════════════════ -->
+      <section class="slide-hero">
+        <div class="stat-number blue" style="font-size: 7em; font-weight: 900;">102</div>
+        <p style="font-size: 1.3em; color: var(--text-secondary); margin-top: 0.2em;">skills có sẵn, dùng ngay</p>
+        <div style="margin-top: 1.5em; display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; max-width: 650px;">
+          <span class="pill pill-blue">PRD</span>
+          <span class="pill pill-purple">Architecture</span>
+          <span class="pill pill-green">Code Review</span>
+          <span class="pill pill-orange">Sprint Planning</span>
+          <span class="pill pill-cyan">Test Design</span>
+          <span class="pill pill-blue">Brainstorming</span>
+          <span class="pill pill-purple">Storytelling</span>
+          <span class="pill pill-green">Problem Solving</span>
+          <span class="pill pill-orange">UX Design</span>
+          <span class="pill pill-cyan">Innovation</span>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════
+           SLIDE 13: AI-SDLC LIFECYCLE
+           ═══════════════════════════════════════════ -->
+      <section>
+        <div class="act-label">ACT 4 — AI-SDLC INTEGRATION</div>
+        <h2>Agents Cover Toàn Bộ Lifecycle</h2>
+        <p class="slide-subtitle">7 phases · Quality gates · Continuous delivery</p>
+
+        <div class="flow-horizontal" style="margin: 1.5em 0;">
+          <div class="flow-step active">Discover</div>
+          <span class="flow-arrow">→</span>
+          <div class="flow-step active">Define</div>
+          <span class="flow-arrow">→</span>
+          <div class="flow-step active">Design</div>
+          <span class="flow-arrow">→</span>
+          <div class="flow-step active">Build</div>
+          <span class="flow-arrow">→</span>
+          <div class="flow-step active">Verify</div>
+          <span class="flow-arrow">→</span>
+          <div class="flow-step active">Release</div>
+          <span class="flow-arrow">→</span>
+          <div class="flow-step active">Operate</div>
+        </div>
+
+        <div class="grid-2" style="margin-top: 1em; font-size: 0.78em; max-width: 750px; margin-left: auto; margin-right: auto;">
+          <div class="card card-sm">
+            <p style="margin:0;">📊 <strong>Discover/Define</strong><br><span style="color:var(--text-secondary);">BA + PM agents → PRD, Epics, Stories</span></p>
+          </div>
+          <div class="card card-sm">
+            <p style="margin:0;">🏗️ <strong>Design</strong><br><span style="color:var(--text-secondary);">Architect agent → Architecture, ADRs</span></p>
+          </div>
+          <div class="card card-sm">
+            <p style="margin:0;">💻 <strong>Build</strong><br><span style="color:var(--text-secondary);">Dev agent → Implementation, Code Review</span></p>
+          </div>
+          <div class="card card-sm">
+            <p style="margin:0;">🧪 <strong>Verify/Release</strong><br><span style="color:var(--text-secondary);">QA + TW → Test Design, Docs, Notes</span></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════
+           SLIDE 14: SKILL LAYERS
+           ═══════════════════════════════════════════ -->
+      <section>
+        <div class="act-label">THỰC CHIẾN</div>
+        <h2>Con Người + Agent Phối Hợp</h2>
+        <p class="slide-subtitle">Mỗi phase — con người ra quyết định, Agent thực thi & kiểm tra</p>
+
+        <div class="collab-flow">
+          <div class="collab-phase">
+            <div class="collab-phase-name">Khám phá</div>
+            <div class="collab-human-row">
+              <span class="collab-icon">👤</span>
+              <span>BA/PM phỏng vấn stakeholder</span>
+            </div>
+            <div class="collab-divider"></div>
+            <div class="collab-agent-row">
+              <span class="collab-icon">🤖</span>
+              <span>Nghiên cứu domain & thị trường</span>
+            </div>
+          </div>
+          <span class="collab-arrow">→</span>
+          <div class="collab-phase">
+            <div class="collab-phase-name">Định nghĩa</div>
+            <div class="collab-human-row">
+              <span class="collab-icon">👤</span>
+              <span>BA viết PRD & user stories</span>
+            </div>
+            <div class="collab-divider"></div>
+            <div class="collab-agent-row">
+              <span class="collab-icon">🤖</span>
+              <span>Review PRD, tạo epics/stories</span>
+            </div>
+          </div>
+          <span class="collab-arrow">→</span>
+          <div class="collab-phase">
+            <div class="collab-phase-name">Thiết kế</div>
+            <div class="collab-human-row">
+              <span class="collab-icon">👤</span>
+              <span>SA quyết định kiến trúc</span>
+            </div>
+            <div class="collab-divider"></div>
+            <div class="collab-agent-row">
+              <span class="collab-icon">🤖</span>
+              <span>Tạo DAB, đánh giá trade-off</span>
+            </div>
+          </div>
+          <span class="collab-arrow">→</span>
+          <div class="collab-phase">
+            <div class="collab-phase-name">Xây dựng</div>
+            <div class="collab-human-row">
+              <span class="collab-icon">👤</span>
+              <span>Dev implement stories</span>
+            </div>
+            <div class="collab-divider"></div>
+            <div class="collab-agent-row">
+              <span class="collab-icon">🤖</span>
+              <span>Code review, test, fix bugs</span>
+            </div>
+          </div>
+          <span class="collab-arrow">→</span>
+          <div class="collab-phase">
+            <div class="collab-phase-name">Kiểm thử</div>
+            <div class="collab-human-row">
+              <span class="collab-icon">👤</span>
+              <span>QA thiết kế test plan</span>
+            </div>
+            <div class="collab-divider"></div>
+            <div class="collab-agent-row">
+              <span class="collab-icon">🤖</span>
+              <span>Viết & chạy automated tests</span>
+            </div>
+          </div>
+        </div>
+
+        <div style="margin-top: 1.2em; text-align: center;">
+          <span class="pill pill-cyan" style="font-size: 0.68em;">Agent không thay thế — Agent khuếch đại năng lực từng người</span>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════
+           SLIDE 17: MULTI-REPO
+           ═══════════════════════════════════════════ -->
+      <section>
+        <h2>Multi-Repo, Multi-Service</h2>
+        <p class="slide-subtitle">Dự án lớn: nhiều repo, nhiều service, nhiều team — BMAD vẫn hoạt động</p>
+
+        <div class="grid-3" style="margin-top: 1.2em;">
+          <div class="card card-sm">
+            <h3 style="font-size: 0.85em; color: var(--accent-blue); margin-bottom: 6px;">📁 Mỗi repo có agents riêng</h3>
+            <p style="font-size: 0.72em; color: var(--text-secondary); margin: 0;">Agent hiểu context cụ thể của service đó — không nhầm lẫn cross-service</p>
+          </div>
+          <div class="card card-sm">
+            <h3 style="font-size: 0.85em; color: var(--accent-purple); margin-bottom: 6px;">📋 Shared context qua docs</h3>
+            <p style="font-size: 0.72em; color: var(--text-secondary); margin: 0;">PRD, Architecture — tất cả agents đọc cùng 1 source of truth</p>
+          </div>
+          <div class="card card-sm">
+            <h3 style="font-size: 0.85em; color: var(--accent-green); margin-bottom: 6px;">🎭 Party Mode cross-team</h3>
+            <p style="font-size: 0.72em; color: var(--text-secondary); margin: 0;">Agents từ các team khác nhau thảo luận architecture decisions cùng nhau</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════
+           SLIDE 15: GETTING STARTED
+           ═══════════════════════════════════════════ -->
+      <section>
+        <div class="act-label">ACT 5 — GET STARTED</div>
+        <h2>Bắt Đầu Trong 5 Phút</h2>
+
+        <div class="terminal-mock" style="max-width: 650px; margin-top: 1.2em;">
+          <div class="terminal-titlebar">
+            <div class="terminal-dot red"></div>
+            <div class="terminal-dot yellow"></div>
+            <div class="terminal-dot green"></div>
+            <span class="terminal-title">terminal</span>
+          </div>
+          <div class="terminal-body" style="min-height: auto; max-height: none; padding: 16px 24px; font-size: 0.95em;">
+            <div class="code-line visible" style="opacity:1;transform:none;"><span class="comment"># 1. Install BMAD skills vào IDE</span></div>
+            <div class="code-line visible" style="opacity:1;transform:none;"><span class="comment"># 2. Gõ /bmad-party-mode → bắt đầu thảo luận</span></div>
+            <div class="code-line visible" style="opacity:1;transform:none;"><span class="comment"># 3. Gõ /bmad-agent-builder → tạo agent riêng</span></div>
+            <div class="code-line visible" style="opacity:1;transform:none;"></div>
+            <div class="code-line visible" style="opacity:1;transform:none;"><span class="keyword">Supported:</span> <span class="string">Kiro · Cursor · Claude Code · Windsurf · Copilot · Codex · Open Code</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════
+           SLIDE 16: CTA
+           ═══════════════════════════════════════════ -->
+      <section class="slide-hero">
+        <h2 style="font-size: 2em;">
+          <span class="gradient-text">Bạn sẽ tạo agent đầu tiên</span><br>
+          <span style="color: var(--text-secondary); font-size: 0.8em;">cho vấn đề gì?</span>
+        </h2>
+
+        <div class="cta-links">
+          <a class="cta-link" href="https://docs.bmad-method.org" target="_blank">
+            📖 docs.bmad-method.org
+          </a>
+          <a class="cta-link" href="https://agentskills.io/specification" target="_blank">
+            📋 agentskills.io/specification
+          </a>
+          <a class="cta-link" href="https://github.com/bmad-method" target="_blank">
+            💻 github.com/bmad-method
+          </a>
+        </div>
+
+        <p style="margin-top: 2em; font-size: 0.75em; color: var(--text-muted);">
+          Community Sharing · BMAD Method · Open Source
+        </p>
+      </section>
+
+    </div><!-- /.slides -->
+  </div><!-- /.reveal -->
+
+  <!-- Toolbar -->
+  <div class="presenter-badge" id="presenter-badge">
+    <img src="img/speaker.jpg" alt="Vũ Quang Tám" class="presenter-avatar">
+    <span class="presenter-name">Vũ Quang Tám</span>
+  </div>
+
+  <div class="toolbar">
+    <div class="toolbar-left">
+      <span class="slide-counter" id="slide-counter">1 / 19</span>
+    </div>
+    <div class="toolbar-right">
+      <button class="toolbar-btn" id="btn-theme" title="Toggle Light/Dark Mode">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="12" r="5"/>
+          <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>
+        </svg>
+      </button>
+      <button class="toolbar-btn" id="btn-fullscreen" title="Fullscreen">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M8 3H5a2 2 0 0 0-2 2v3M21 8V5a2 2 0 0 0-2-2h-3M3 16v3a2 2 0 0 0 2 2h3M16 21h3a2 2 0 0 0 2-2v-3"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Reveal.js -->
+  <script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.js"></script>
+
+  <!-- Demo Engine -->
+  <script src="js/typewriter.js"></script>
+  <script src="js/demo-engine.js"></script>
+
+  <!-- Initialize -->
+  <script>
+    Reveal.initialize({
+      hash: true,
+      history: true,
+      controls: false,
+      progress: true,
+      center: true,
+      transition: 'fade',
+      transitionSpeed: 'default',
+      backgroundTransition: 'fade',
+      width: 1280,
+      height: 720,
+      margin: 0.06,
+      minScale: 0.5,
+      maxScale: 2.0,
+      keyboard: {
+        13: null // We handle Enter ourselves
+      }
+    });
+
+    // ─── PARTY MODE DEMO ───────────────────────────────────
+    demoEngine.register('partyMode', {
+      steps: [
+        {
+          type: 'agent-message',
+          container: 'chat-container',
+          avatar: '📋',
+          agentName: 'John (PM)',
+          agentClass: 'pm',
+          thinkTime: 1200,
+          typeSpeed: 22,
+          text: 'Khoan. Trước khi bàn slide — người nghe đến session này để làm gì? Họ không đến để nghe feature list. Họ cần tin rằng tool này giải quyết được vấn đề CỦA HỌ. Pain point trước, solution sau.'
+        },
+        {
+          type: 'agent-message',
+          container: 'chat-container',
+          avatar: '🧠',
+          agentName: 'Carson (Brainstorming)',
+          agentClass: 'brainstorm',
+          thinkTime: 1000,
+          typeSpeed: 20,
+          text: 'YES AND — mở bằng live demo luôn! Đừng giải thích BMAD là gì. Cho họ THẤY trước, gây WOW rồi mới peel back the layers. Rule số 1: audience phải muốn hiểu trước khi mình giải thích.'
+        },
+        {
+          type: 'agent-message',
+          container: 'chat-container',
+          avatar: '🏗️',
+          agentName: 'Winston (Architect)',
+          agentClass: 'architect',
+          thinkTime: 1800,
+          typeSpeed: 26,
+          text: 'Đồng ý phần demo, nhưng cần technical depth vừa đủ. Architecture concepts — skill layers, independent subagent spawning, portable spec — đó mới là thứ khiến dev thấy serious, không phải chỉ fancy UI.'
+        },
+        {
+          type: 'agent-message',
+          container: 'chat-container',
+          avatar: '📖',
+          agentName: 'Sophia (Storyteller)',
+          agentClass: 'storyteller',
+          thinkTime: 1500,
+          typeSpeed: 24,
+          text: 'Mỗi phần cần trả lời "Tại sao tôi nên quan tâm?" trong 30 giây đầu. Developer hoài nghi — hook ngay hoặc mất mãi. Narrative arc: Pain → Magic → Power → Proof → Your Turn.'
+        },
+        {
+          type: 'agent-message',
+          container: 'chat-container',
+          avatar: '💻',
+          agentName: 'Amelia (Dev)',
+          agentClass: 'dev',
+          thinkTime: 900,
+          typeSpeed: 18,
+          text: 'Demo > Explain. Tỷ lệ 70/30. Build agent MỚI ngay trên stage trong 5 phút. Dev community tin code chạy thật, không tin slide đẹp. Cho họ clone được, reproduce được.'
+        },
+        {
+          type: 'agent-message',
+          container: 'chat-container',
+          avatar: '📋',
+          agentName: 'John (PM)',
+          agentClass: 'pm',
+          thinkTime: 1200,
+          typeSpeed: 22,
+          text: 'Tổng kết: Pain point (5p) → Party Mode demo (12p) → Agent Builder (8p) → AI-SDLC concept (10p) → CTA (3p). Kết bằng câu hỏi: "bạn sẽ build agent đầu tiên cho vấn đề gì?" — không phải "cảm ơn đã lắng nghe."'
+        },
+        {
+          type: 'agent-message',
+          container: 'chat-container',
+          avatar: '🎯',
+          agentName: '— Orchestrator Note —',
+          agentClass: 'orchestrator',
+          thinkTime: 800,
+          typeSpeed: 18,
+          text: '5 agents đồng thuận: mở bằng pain point, demo trước giải thích sau, technical depth vừa đủ, narrative arc rõ ràng, kết bằng CTA actionable. Điểm khác biệt: Winston muốn nhiều technical depth hơn, Carson muốn audience participation, Sophia nhấn mạnh storytelling arc.'
+        }
+      ],
+      onStart: function() {
+        document.getElementById('chat-container').innerHTML = '';
+      },
+      onReset: function() {
+        const c = document.getElementById('chat-container');
+        if (c) c.innerHTML = '';
+      }
+    });
+
+    // ─── AGENT BUILDER DEMO ────────────────────────────────
+    demoEngine.register('agentBuilder', {
+      steps: [
+        {
+          type: 'prompt',
+          container: 'agent-builder-container',
+          prefix: '> ',
+          text: '/bmad-agent-builder Tạo Agent mới',
+          typeSpeed: 36
+        },
+        {
+          type: 'status',
+          elementId: 'agent-status',
+          html: '<span class="status-badge running">● Giai đoạn 1</span> <span style="color:var(--text-primary);margin-left:8px;">Khám phá ý tưởng</span>'
+        },
+        {
+          type: 'prompt',
+          container: 'agent-builder-container',
+          prefix: '🏗️ Builder: ',
+          text: 'Agent này là AI? Tính cách như nào? Khi người dùng tương tác, họ nên cảm thấy thế nào?',
+          typeSpeed: 22
+        },
+        {
+          type: 'prompt',
+          container: 'agent-builder-container',
+          prefix: 'Bạn: ',
+          text: 'Security Code Reviewer. Hoang tưởng nhưng chính xác. Như có một senior security engineer ngồi cạnh review code.',
+          typeSpeed: 26
+        },
+        {
+          type: 'prompt',
+          container: 'agent-builder-container',
+          prefix: '🏗️ Builder: ',
+          text: 'Kết quả cốt lõi là gì? Thành công trông như thế nào với người dùng?',
+          typeSpeed: 22
+        },
+        {
+          type: 'prompt',
+          container: 'agent-builder-container',
+          prefix: 'Bạn: ',
+          text: 'Bắt lỗ hổng OWASP Top 10 TRƯỚC khi lên production. Học được pattern riêng của team theo thời gian.',
+          typeSpeed: 26
+        },
+        {
+          type: 'prompt',
+          container: 'agent-builder-container',
+          prefix: '🏗️ Builder: ',
+          text: 'Agent này có cần nhớ giữa các phiên không? Nếu bạn dùng mỗi ngày trong 1 tháng, phiên thứ 30 có khác phiên đầu tiên?',
+          typeSpeed: 20
+        },
+        {
+          type: 'prompt',
+          container: 'agent-builder-container',
+          prefix: 'Bạn: ',
+          text: 'Có — nó cần nhớ codebase, các lỗ hổng đã phát hiện, quy ước của team.',
+          typeSpeed: 26
+        },
+        {
+          type: 'prompt',
+          container: 'agent-builder-container',
+          prefix: '🏗️ Builder: ',
+          text: 'Xác nhận: Memory Agent ✓ Agent này cần một cái tên — bạn muốn gọi nó là gì?',
+          typeSpeed: 20
+        },
+        {
+          type: 'prompt',
+          container: 'agent-builder-container',
+          prefix: 'Bạn: ',
+          text: 'Mr. Secu.',
+          typeSpeed: 30
+        },
+        {
+          type: 'prompt',
+          container: 'agent-builder-container',
+          prefix: '🏗️ Builder: ',
+          text: 'Mr. Secu — hay đấy. Lần chạy đầu sẽ là "First Breath" — Mr. Secu thức dậy, làm quen với bạn, rồi bắt đầu làm việc. Đang build...',
+          typeSpeed: 20
+        },
+        {
+          type: 'status',
+          elementId: 'agent-status',
+          html: '<span class="status-badge running">● Giai đoạn 5</span> <span style="color:var(--text-primary);margin-left:8px;">Build — Tạo Memory Agent</span>'
+        },
+        {
+          type: 'code-block',
+          container: 'agent-builder-container',
+          lines: [
+            '',
+            '<span class="comment"># Kết quả: Memory Agent với Sanctum</span>',
+            '',
+            '<span class="keyword">agent-mr-secu/</span>',
+            '  <span class="property">├── SKILL.md</span>            <span class="comment"># Bootloader (~30 dòng)</span>',
+            '  <span class="property">├── references/</span>',
+            '  <span class="property">│   └── first-breath.md</span>   <span class="comment"># 🎂 Ngày sinh của Agent</span>',
+            '  <span class="property">├── assets/</span>             <span class="comment"># Các template sanctum</span>',
+            '  <span class="property">│   ├── PERSONA-template.md</span>  <span class="comment"># Hạt giống nhân cách</span>',
+            '  <span class="property">│   ├── BOND-template.md</span>     <span class="comment"># Mối quan hệ với chủ</span>',
+            '  <span class="property">│   └── MEMORY-template.md</span>   <span class="comment"># Bộ nhớ lâu dài</span>',
+            '  <span class="property">└── scripts/</span>',
+            '      <span class="property">└── init-sanctum.py</span>   <span class="comment"># Tạo thư mục nhớ</span>'
+          ]
+        },
+        {
+          type: 'progress',
+          elementId: 'agent-progress',
+          percentage: 100
+        },
+        {
+          type: 'file-appear',
+          elementId: 'new-agent-file'
+        },
+        {
+          type: 'status',
+          elementId: 'agent-status',
+          html: '<span class="status-badge success">✓ Đã build</span> <span style="color:var(--accent-green);margin-left:8px;">Mr. Secu sẵn sàng</span><br><span style="color:var(--text-muted);font-size:0.85em;margin-top:4px;display:inline-block;">🎂 Lần chạy đầu: First Breath — Mr. Secu thức dậy và học về team bạn</span>'
+        },
+        // ── First Breath: Mr. Secu thức dậy ──
+        {
+          type: 'prompt',
+          container: 'agent-builder-container',
+          prefix: '> ',
+          text: '/mr-secu',
+          typeSpeed: 36
+        },
+        {
+          type: 'status',
+          elementId: 'agent-status',
+          html: '<span class="status-badge running">● First Breath</span> <span style="color:var(--text-primary);margin-left:8px;">Chưa có sanctum → Đang khởi tạo...</span>'
+        },
+        {
+          type: 'code-block',
+          container: 'agent-builder-container',
+          lines: [
+            '',
+            '<span class="comment"># Chạy init-sanctum.py...</span>',
+            '<span class="string">✓ Đã tạo _bmad/memory/mr-secu/</span>',
+            '<span class="string">✓ PERSONA.md, BOND.md, MEMORY.md khởi tạo xong</span>',
+            '<span class="comment"># Đang nạp first-breath.md...</span>',
+            ''
+          ]
+        },
+        {
+          type: 'prompt',
+          container: 'agent-builder-container',
+          prefix: '🛡️ Mr. Secu: ',
+          text: 'Chào. Tôi là Mr. Secu — vừa được sinh ra. Trước khi bắt đầu soi code, tôi cần hiểu team bạn. Stack công nghệ chính là gì?',
+          typeSpeed: 20
+        },
+        {
+          type: 'prompt',
+          container: 'agent-builder-container',
+          prefix: 'Bạn: ',
+          text: 'Node.js + TypeScript, PostgreSQL, Redis. Monorepo với NestJS.',
+          typeSpeed: 28
+        },
+        {
+          type: 'prompt',
+          container: 'agent-builder-container',
+          prefix: '🛡️ Mr. Secu: ',
+          text: 'Đã ghi nhận. Lỗ hổng nào team hay gặp nhất? SQL injection? Auth bypass? Hay rò rỉ secret?',
+          typeSpeed: 20
+        },
+        {
+          type: 'prompt',
+          container: 'agent-builder-container',
+          prefix: 'Bạn: ',
+          text: 'Chủ yếu là input chưa validate và hardcoded secrets trong biến môi trường.',
+          typeSpeed: 28
+        },
+        {
+          type: 'prompt',
+          container: 'agent-builder-container',
+          prefix: '🛡️ Mr. Secu: ',
+          text: 'Đã ghi nhớ vào bộ nhớ dài hạn. Từ phiên sau, tôi sẽ ưu tiên kiểm tra input validation và phát hiện secrets cho team bạn — không cần nhắc lại.',
+          typeSpeed: 20
+        },
+        {
+          type: 'code-block',
+          container: 'agent-builder-container',
+          lines: [
+            '',
+            '<span class="comment"># Đang lưu vào sanctum...</span>',
+            '<span class="string">✓ BOND.md → Stack: NestJS/TS/PostgreSQL/Redis</span>',
+            '<span class="string">✓ MEMORY.md → Ưu tiên: input validation, secrets</span>',
+            '<span class="string">✓ PERSONA.md → Nhân cách đã hiệu chỉnh</span>'
+          ]
+        },
+        {
+          type: 'status',
+          elementId: 'agent-status',
+          html: '<span class="status-badge success">✓ First Breath hoàn tất</span> <span style="color:var(--accent-green);margin-left:8px;">Mr. Secu đã thức dậy</span><br><span style="color:var(--text-muted);font-size:0.85em;margin-top:4px;display:inline-block;">📝 Bộ nhớ đã lưu — phiên tiếp theo Mr. Secu sẽ nhớ toàn bộ context này</span>'
+        }
+      ],
+      onStart: function() {
+        document.getElementById('agent-builder-container').innerHTML = '';
+        var s = document.getElementById('agent-status');
+        s.style.opacity = '0'; s.innerHTML = '';
+        var p = document.getElementById('agent-progress');
+        p.classList.remove('visible');
+        p.querySelector('.progress-bar-fill').style.width = '0%';
+        var f = document.getElementById('new-agent-file');
+        f.style.opacity = '0'; f.classList.remove('active');
+      },
+      onReset: function() {
+        var c = document.getElementById('agent-builder-container');
+        if (c) c.innerHTML = '';
+        var s = document.getElementById('agent-status');
+        if (s) { s.style.opacity = '0'; s.innerHTML = ''; }
+        var p = document.getElementById('agent-progress');
+        if (p) { p.classList.remove('visible'); p.querySelector('.progress-bar-fill').style.width = '0%'; }
+        var f = document.getElementById('new-agent-file');
+        if (f) { f.style.opacity = '0'; f.classList.remove('active'); }
+      }
+    });
+
+    // ─── BUG FIX DEMO ─────────────────────────────────────
+    demoEngine.register('bugFix', {
+      steps: [
+        {
+          type: 'agent-message',
+          container: 'bugfix-chat-container',
+          avatar: '💻',
+          agentName: 'Amelia (Dev)',
+          agentClass: 'dev',
+          thinkTime: 1000,
+          typeSpeed: 20,
+          text: 'Nhìn vào code — webhook handler đang dùng shared HTTP client với timeout 5s. Khi DB query chậm (>3s), tổng response time vượt 5s → provider retry → duplicate processing. Race condition điển hình khi connection pool bị exhaust.'
+        },
+        {
+          type: 'agent-message',
+          container: 'bugfix-chat-container',
+          avatar: '🏗️',
+          agentName: 'Winston (Architect)',
+          agentClass: 'architect',
+          thinkTime: 1600,
+          typeSpeed: 24,
+          text: 'Đúng nhưng chưa đủ. Root cause sâu hơn: connection pool max=10 mà webhook burst có thể 50 req/s. Khi pool exhausted, requests queue lên → cascade timeout. Fix đúng: (1) tách webhook processing sang async queue, (2) respond 200 ngay lập tức, (3) process offline với retry logic riêng.'
+        },
+        {
+          type: 'agent-message',
+          container: 'bugfix-chat-container',
+          avatar: '🧪',
+          agentName: 'Murat (QA)',
+          agentClass: 'qa',
+          thinkTime: 1400,
+          typeSpeed: 22,
+          text: 'Reproduce strategy: dùng k6 load test simulate 50 concurrent webhook calls + inject DB latency 3s bằng pg_sleep(). Verify criteria: (1) zero 5xx response, (2) idempotency key prevent duplicate, (3) p99 < 500ms. Cần test cả scenario provider retry sau timeout.'
+        },
+        {
+          type: 'agent-message',
+          container: 'bugfix-chat-container',
+          avatar: '📋',
+          agentName: 'John (PM)',
+          agentClass: 'pm',
+          thinkTime: 1200,
+          typeSpeed: 20,
+          text: 'Business impact: 5% failed = ~200 transactions/ngày mất tracking. Revenue không mất (payment đã processed) nhưng customer experience tệ — user không nhận confirmation. Priority: fix trong sprint này, hotfix branch. Communicate stakeholders: ETA 2 ngày.'
+        },
+        {
+          type: 'agent-message',
+          container: 'bugfix-chat-container',
+          avatar: '🎯',
+          agentName: '— Orchestrator Summary —',
+          agentClass: 'orchestrator',
+          thinkTime: 800,
+          typeSpeed: 18,
+          text: 'Root cause: connection pool exhaustion under burst traffic → cascade timeout. Fix plan: ① Immediate hotfix: tăng timeout + pool size (giảm symptom) ② Proper fix: async queue pattern (respond 200 → process offline) ③ Add idempotency key check ④ Load test validate với k6. Consensus: tất cả agents đồng ý async pattern là correct long-term fix.'
+        }
+      ],
+      onStart: function() {
+        document.getElementById('bugfix-chat-container').innerHTML = '';
+      },
+      onReset: function() {
+        const c = document.getElementById('bugfix-chat-container');
+        if (c) c.innerHTML = '';
+      }
+    });
+
+    // ─── KEYBOARD + SLIDE CHANGE ───────────────────────────
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Enter' || (e.key === ' ' && demoEngine.isRunning)) {
+        if (demoEngine.isRunning) {
+          e.preventDefault();
+          e.stopPropagation();
+          demoEngine.next().then(function(consumed) {
+            if (!consumed) Reveal.next();
+          });
+          return;
+        }
+        if (e.key === 'Enter') {
+          e.preventDefault();
+          Reveal.next();
+        }
+      }
+    }, true);
+
+    Reveal.on('slidechanged', function(event) {
+      var slide = event.currentSlide;
+      var demoName = slide.dataset.demo;
+      if (demoEngine.currentDemo) {
+        demoEngine.reset(demoEngine.currentDemo);
+      }
+      if (demoName) {
+        demoEngine.start(demoName);
+      }
+      // Update slide counter
+      updateSlideCounter();
+      updatePresenterBadge();
+    });
+
+    // ─── TOOLBAR ───────────────────────────────────────────
+    function updateSlideCounter() {
+      var indices = Reveal.getIndices();
+      var total = Reveal.getTotalSlides();
+      if (total > 0) {
+        document.getElementById('slide-counter').textContent = (indices.h + 1) + ' / ' + total;
+      }
+    }
+
+    Reveal.on('ready', function() {
+      updateSlideCounter();
+      updatePresenterBadge();
+    });
+
+    // Presenter badge visibility
+    function updatePresenterBadge() {
+      var badge = document.getElementById('presenter-badge');
+      var index = Reveal.getIndices().h;
+      if (index >= 1) {
+        badge.classList.add('visible');
+      } else {
+        badge.classList.remove('visible');
+      }
+    }
+
+    // Theme toggle
+    document.getElementById('btn-theme').addEventListener('click', function() {
+      document.body.classList.toggle('dark-mode');
+    });
+
+    // Fullscreen toggle
+    document.getElementById('btn-fullscreen').addEventListener('click', function() {
+      if (!document.fullscreenElement) {
+        document.documentElement.requestFullscreen();
+      } else {
+        document.exitFullscreen();
+      }
+    });
+  </script>
+</body>
+</html>

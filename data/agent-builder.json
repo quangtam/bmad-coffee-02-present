@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "title": "Agent Builder Demo",
+    "description": "Live creation of a Security Reviewer agent from scratch"
+  },
+  "steps": [
+    {
+      "type": "prompt",
+      "text": "/bmad-agent-builder Create an Agent",
+      "prefix": ">"
+    },
+    {
+      "type": "status",
+      "text": "🤖 Agent Builder activated. Let's create your custom agent!"
+    },
+    {
+      "type": "prompt",
+      "text": "Security Code Reviewer — reviews code for OWASP Top 10 vulnerabilities",
+      "prefix": "Agent name & purpose:"
+    },
+    {
+      "type": "code-block",
+      "description": "Generating SKILL.md",
+      "lines": [
+        "<span class='comment'># Security Code Reviewer</span>",
+        "",
+        "<span class='keyword'>name:</span> <span class='string'>\"security-reviewer\"</span>",
+        "<span class='keyword'>title:</span> <span class='string'>\"Security Code Reviewer\"</span>",
+        "<span class='keyword'>icon:</span> <span class='string'>\"🛡️\"</span>",
+        "",
+        "<span class='keyword'>description:</span> |",
+        "  <span class='string'>Reviews code changes for OWASP Top 10</span>",
+        "  <span class='string'>vulnerabilities, injection flaws, auth</span>",
+        "  <span class='string'>bypasses, and sensitive data exposure.</span>",
+        "",
+        "<span class='keyword'>personality:</span>",
+        "  <span class='property'>style:</span> <span class='string'>\"Paranoid but precise\"</span>",
+        "  <span class='property'>approach:</span> <span class='string'>\"Assume breach, verify everything\"</span>",
+        "",
+        "<span class='keyword'>skills:</span>",
+        "  - <span class='string'>OWASP Top 10:2025 analysis</span>",
+        "  - <span class='string'>Dependency vulnerability scanning</span>",
+        "  - <span class='string'>Auth flow validation</span>",
+        "  - <span class='string'>Input sanitization check</span>",
+        "  - <span class='string'>Secret detection in source</span>",
+        "",
+        "<span class='keyword'>checklist:</span>",
+        "  - <span class='string'>SQL injection vectors?</span>",
+        "  - <span class='string'>XSS in user inputs?</span>",
+        "  - <span class='string'>Hardcoded secrets?</span>",
+        "  - <span class='string'>Missing auth on endpoints?</span>",
+        "  - <span class='string'>Insecure deserialization?</span>"
+      ]
+    },
+    {
+      "type": "progress",
+      "label": "Validating agent structure...",
+      "percentage": 100
+    },
+    {
+      "type": "status",
+      "text": "✅ Agent created: .kiro/skills/security-reviewer/SKILL.md\n🎯 Ready to use: /security-reviewer or via Party Mode"
+    }
+  ]
+}
